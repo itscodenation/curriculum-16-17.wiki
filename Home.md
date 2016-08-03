@@ -3,9 +3,3 @@
 
 Please use this wiki as a space to upload Slides, Projects ideas, Solution Code, games, short activities, etc. that you created for your class and would like to share with other. Edits can be made on the pages to the right.
 
-
-###Foundations Course Resources
-
-###Advanced Course Resources
-
-###Studio Course Resources
