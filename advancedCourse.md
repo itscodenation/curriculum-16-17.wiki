@@ -1,4 +1,4 @@
-#Foundations Course Resources
+#Advanced Course Resources
 Please provide links to resources you created based on the project it is most relevant to. If you have created your own project please feel free to add that here as well.
 
 ## Introductions
