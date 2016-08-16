@@ -20,6 +20,7 @@ Please provide links to resources you created based on the unit it is most relev
 ##Unit 8: JavaScript Introductions
 
 ##Unit 9: Conditionals, Variables & Strings
+* [Jeopardy Question Bank](https://docs.google.com/document/d/1ZLBdjwvNwLsnto103SG57T7g2r_ceGMLWh0lcj287Aw/edit?usp=sharing) A list of many questions that could be used for a custom jeopardy board.
 
 ##Unit 10: Functions
 
