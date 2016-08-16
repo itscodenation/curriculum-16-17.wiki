@@ -25,7 +25,7 @@ Please provide links to resources you created based on the unit it is most relev
 ##Unit 10: Functions
 
 ##Unit 11: Math & Arrays
-
+* [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee) A project that uses jQuery and an array to change the background color of a webpage.
 ##Unit 12: Loops
 
 ##Unit 13: Animations and Collisions
