@@ -17,7 +17,8 @@ Please provide links to resources you created based on the unit it is most relev
 * [Guess the wireframe game](http://dedesigntheweb.com/1/index.html#.WAe5CqOZNN0)
 
 ##Unit 5: jQuery
-* [Simpson jQuery project for Extra Practice] (https://docs.google.com/presentation/d/1Sb_NK1P2NxphWXwc3glcTY0f6Ee0O_gOfnGBgcMvk9k/edit#slide=id.g193894fb05_0_58)
+* [Simpson jQuery project for Extra Practice] (https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g14e98e84b8_0_15)Part 1
+* [Simpson jQuery project for Extra Practice] (https://docs.google.com/presentation/d/1Sb_NK1P2NxphWXwc3glcTY0f6Ee0O_gOfnGBgcMvk9k/edit#slide=id.g193894fb05_0_58)Part 2
 
 
 ##Unit 6: Cloud 9 & Multi-page sites
