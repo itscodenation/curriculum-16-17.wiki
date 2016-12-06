@@ -14,6 +14,8 @@ Please provide links to resources you created based on the unit it is most relev
 
 
 ##Unit 4: Positioning, Layout & Wireframing
+* [Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng)
+* [More involved do-now for Fixed/Relative/Absolute positioning](https://drive.google.com/open?id=1_Ierv0HCjN8GjM7qfoBL3rynkuUfBz7hRDasgCF-bDc)
 * [Guess the wireframe game](http://dedesigntheweb.com/1/index.html#.WAe5CqOZNN0)
 
 ##Unit 5: jQuery
