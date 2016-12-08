@@ -37,6 +37,7 @@ Please provide links to resources you created based on the unit it is most relev
 
 ##Unit 9: Conditionals, Variables & Strings
 * [Jeopardy Question Bank](https://docs.google.com/document/d/1ZLBdjwvNwLsnto103SG57T7g2r_ceGMLWh0lcj287Aw/edit?usp=sharing) A list of many questions that could be used for a custom jeopardy board.
+* [Kim and Kayne MadLibs](https://gist.github.com/Bijesse/fc6d7f083812193edde5ac3f9865d11a) Lots of jQuery. Uses variables to store parts of speech
 
 
 ##Unit 10: Functions
