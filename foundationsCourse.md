@@ -24,7 +24,7 @@ Please provide links to resources you created based on the unit it is most relev
 * [Angry Birds Mini-jQuery Project](https://popcode.org/?gist=9733eb74379188b0a8ebf968f29337a9) MOAR jQUERY PRACTICE!!!
 * [Input, values and events](https://popcode.org/?gist=784f790aa8c5c269cd23fa030b44c61c) - more advanced do-now with step-by-step in code
 * [Simple working examples of input, values and events](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf)
-
+* [jQuery Shopping Page exercise](https://docs.google.com/presentation/d/1MvGB-zKLNpacOVwlU1URWbS6K_6buSvUW1__e_0Floc/edit#slide=id.g12ee5b58a7_0_5) - students use jQuery to create their own online shop
 
 ##Unit 6: Cloud 9 & Multi-page sites
 
