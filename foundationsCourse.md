@@ -32,8 +32,8 @@ Please provide links to resources you created based on the unit it is most relev
 * [Jeopardy Review Game](https://www.jeopardy.rocks/scriptedmp3review) - for HTML, CSS, and Jquery review before the Mid-Year Challenge
 
 ##Unit 7: GitHub Collaboration
-*[Game](http://learngitbranching.js.org/)--Learn Git Branching
-*GitHub [CheatSheet](https://education.github.com/git-cheat-sheet-education.pdf)
+* [Game](http://learngitbranching.js.org/)--Learn Git Branching
+* GitHub [CheatSheet](https://education.github.com/git-cheat-sheet-education.pdf)
 
 ##Unit 8: JavaScript Introductions
 
