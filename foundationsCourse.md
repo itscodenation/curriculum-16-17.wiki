@@ -29,7 +29,7 @@ Please provide links to resources you created based on the unit it is most relev
 
 
 ##Unit 6: Cloud 9 & Multi-page sites
-
+* [Intro to C9 Website - very basic steps](https://docs.google.com/document/d/11hSW6a9REO_RBYqpbVD4_dF-zO6uSasPParNJAZizSo/edit?usp=sharing)-- Includes slides, Paper copy Do Now, Repo to be forked&cloned, and step-by-step teacher notes)
 
 ##Unit 7: GitHub Collaboration
 
