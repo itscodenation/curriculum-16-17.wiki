@@ -26,6 +26,7 @@ Please provide links to resources you created based on the unit it is most relev
 * [Simple working examples of input, values and events](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf)
 * [jQuery Shopping Page exercise](https://docs.google.com/presentation/d/1MvGB-zKLNpacOVwlU1URWbS6K_6buSvUW1__e_0Floc/edit#slide=id.g12ee5b58a7_0_5) - students use jQuery to create their own online shop
 * [Streetfighter Ryu](https://popcode.org/?gist=0dc4428b629c9725a7318e054ff60a32)--more event handler practice! Click [here](http://isvictorious.github.io/jquery-streetfighter/) for demo.
+* [Mario Mini Jquery Review](https://popcode.org/?gist=7197dab2ba1b7d3e29d3b20fea8e87b7) - Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)
 
 ##Unit 6: Cloud 9 & Multi-page sites
 * [Intro to C9 Website - very basic steps](https://docs.google.com/document/d/11hSW6a9REO_RBYqpbVD4_dF-zO6uSasPParNJAZizSo/edit?usp=sharing)-- Includes slides, Paper copy Do Now, Repo to be forked&cloned, and step-by-step teacher notes)
