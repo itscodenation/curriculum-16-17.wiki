@@ -29,7 +29,7 @@ Please provide links to resources you created based on the unit it is most relev
 * [Mario Mini Jquery Review](https://popcode.org/?gist=7197dab2ba1b7d3e29d3b20fea8e87b7) - Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)
 
 ##Unit 6: Cloud 9 & Multi-page sites
-* [Intro to C9 Website - very basic steps](https://docs.google.com/document/d/11hSW6a9REO_RBYqpbVD4_dF-zO6uSasPParNJAZizSo/edit?usp=sharing)-- Includes slides, Paper copy Do Now, Repo to be forked&cloned, and step-by-step teacher notes)
+* [Intro to C9 Website - very basic steps](https://docs.google.com/document/d/11hSW6a9REO_RBYqpbVD4_dF-zO6uSasPParNJAZizSo/edit?usp=sharing)-- Includes slides, Paper copy Do Now, Repo to be forked&cloned, and step-by-step teacher notes, covers commenting in code, HTML, CSS styling, anchor tags, jQuery, linking local pages)
 * [Jeopardy Review Game](https://www.jeopardy.rocks/scriptedmp3review) - for HTML, CSS, and Jquery review before the Mid-Year Challenge
 
 ##Unit 7: GitHub Collaboration
