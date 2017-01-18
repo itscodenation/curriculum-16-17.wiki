@@ -35,6 +35,7 @@ Please provide links to resources you created based on the unit it is most relev
 ##Unit 7: GitHub Collaboration
 * [Game](http://learngitbranching.js.org/)--Learn Git Branching
 * GitHub [CheatSheet](https://education.github.com/git-cheat-sheet-education.pdf)
+* [Git Basic Workflow Codecademy Lesson] (https://www.codecademy.com/learn/learn-git)
 
 ##Unit 8: JavaScript Introductions
 
