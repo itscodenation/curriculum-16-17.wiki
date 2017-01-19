@@ -18,6 +18,16 @@ Please provide links to resources you created based on the project it is most re
 
 ## Open Weather API
 
+NYC MTA API (Location & Google Maps)
+(PART 1) https://docs.google.com/presentation/d/1rpHEbY0RpXVlpdIAFpCp_HWd0I8_kD6d_7HcPHxyGQQ/edit#slide=id.p4
+(PART 2) https://docs.google.com/presentation/d/1tk5r-PcAB5VOZ5HJWygPoujZXqd8UZjJpVi2ZMxHf3A/edit
+
+NYC MTA API (Arrivals & Departures)
+https://docs.google.com/presentation/d/18IAu7uqyb-BFKqZzEiMwYK2vhD5qOQmVXXhQ6GqRy7s/edit#slide=id.p
+
+## Animations
+https://docs.google.com/presentation/d/1fQxGF-8f-3XXoIR281o1dK8v4jy3G-D1wTCxwiJvK38/edit#slide=id.g1619a5b927_0_0
+
 ## Tech Culture Day
 
 ## Entreprenuer
