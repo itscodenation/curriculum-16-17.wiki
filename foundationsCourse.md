@@ -38,6 +38,10 @@ Please provide links to resources you created based on the unit it is most relev
 * GitHub [CheatSheet](https://education.github.com/git-cheat-sheet-education.pdf)
 * [Git Basic Workflow Codecademy Lesson] (https://www.codecademy.com/learn/learn-git)
 
+###Mid-Year Review Unit
+
+* [jQuery Review Project](https://github.com/ogoog/jQuery-Review-Project): A review of units 1-8 with a healthy dose of jQuery click event handling and show/hide functionality
+
 ##Unit 8: JavaScript Introductions
 
 
