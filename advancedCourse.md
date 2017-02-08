@@ -4,6 +4,7 @@ Please provide links to resources you created based on the project it is most re
 ## Introductions
 
 ## Foundations Review
+* JavaScript Fundamentals activity reviewing variables, functions, and arrays [here](https://docs.google.com/presentation/d/1V6mq9P3JUGvsRmRcbn002n_L-tPwymNlFSYVye6d7yU/edit#slide=id.g1bbb9e7ea4_0_69)
 
 ## Website Redesign
 
