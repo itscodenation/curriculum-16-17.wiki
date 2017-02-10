@@ -44,12 +44,12 @@ Please provide links to resources you created based on the unit it is most relev
 
 ##Unit 8: JavaScript Introductions
 
+* [Lesson Slides with Improved Do Nows](https://docs.google.com/presentation/d/14xm-oqTl7zKcRqhPHqusHCb0dHV308tgWha3wWHWxVk/edit#slide=id.gc63b2358e_0_0)
 
 ##Unit 9: Conditionals, Variables & Strings
 * [Jeopardy Question Bank](https://docs.google.com/document/d/1ZLBdjwvNwLsnto103SG57T7g2r_ceGMLWh0lcj287Aw/edit?usp=sharing) A list of many questions that could be used for a custom jeopardy board.
 * [Kim and Kayne MadLibs](https://gist.github.com/Bijesse/fc6d7f083812193edde5ac3f9865d11a) Lots of jQuery. Uses variables to store parts of speech
 * [Values, Types, Operators Guided Notes or Worksheet] (https://docs.google.com/document/d/1UdKqYGZ8imQGA0uwg9KE91xmITyrjPUW_ugea9Klwek/edit?ts=5874f007#heading=h.uhvz8bpln74z) Part 1: Students differentiate between boolean, number, and string. Part 2: Operators (+, *, /, !==, ===, <, <=) Part 3: Variables Part 4: Variables+Operators
-
 
 ##Unit 10: Functions
 
