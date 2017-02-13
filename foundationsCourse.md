@@ -45,7 +45,7 @@ Please provide links to resources you created based on the unit it is most relev
 ##Unit 8: JavaScript Introductions
 
 * [Lesson Slides with Improved Do Nows](https://docs.google.com/presentation/d/14xm-oqTl7zKcRqhPHqusHCb0dHV308tgWha3wWHWxVk/edit#slide=id.gc63b2358e_0_0)
-* [Popcode link with Tiny Turtle loaded](https://popcode.org/?gist=ae980f307f5cec4821dca56a1a6414dd)
+* [Popcode link with Tiny Turtle loaded](https://popcode.org/?gist=17102268aaf06ec26fca3a6e271e70ba)
 
 ##Unit 9: Conditionals, Variables & Strings
 * [Jeopardy Question Bank](https://docs.google.com/document/d/1ZLBdjwvNwLsnto103SG57T7g2r_ceGMLWh0lcj287Aw/edit?usp=sharing) A list of many questions that could be used for a custom jeopardy board.
