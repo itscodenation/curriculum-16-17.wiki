@@ -32,3 +32,7 @@ https://docs.google.com/presentation/d/1fQxGF-8f-3XXoIR281o1dK8v4jy3G-D1wTCxwiJv
 ## Tech Culture Day
 
 ## Entreprenuer
+
+## Other
+
+[Debugging] https://docs.google.com/presentation/d/19I-R0HwPur0lC4ulfgDUt_tMxoeM6ZboudgzBApLgdI/edit#slide=id.g135945ce02_0_222
