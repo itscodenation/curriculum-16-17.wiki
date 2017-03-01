@@ -77,3 +77,5 @@ Please provide links to resources you created based on the unit it is most relev
 * [Algorithms](https://docs.google.com/presentation/d/1e6-VRFrFIvtS12gBb86giq5UEnMfYKfhwyCukWNtK0Q/edit?ts=58745e9b#slide=id.g1a6addcc80_0_13) Use Scratch to practice creating an algorithm.
 
 * [Vocabulary Posters] (https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.
+
+* [Interactive jQuery Reference Table] (https://popcode.org/?gist=ad90bdd7a31ba4c0c84c1bec0320a95b)This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.
