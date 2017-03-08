@@ -12,6 +12,7 @@ Please provide links to resources you created based on the unit it is most relev
 
 ##Unit 3: HTML Lists, IDs & Classes
 
+* [Sunglass Central] (https://docs.google.com/presentation/d/1khF-qbAOYWP3EurknU2bmGXosKbX32FEXA1w-NjDceg/edit#slide=id.g1910549213_0_34) This project allows students to practice Unit 3 skills by creating an online sunglasses shop.
 
 ##Unit 4: Positioning, Layout & Wireframing
 * [Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng)
