@@ -56,6 +56,7 @@ Please provide links to resources you created based on the unit it is most relev
 * [Kim and Kayne MadLibs](https://gist.github.com/Bijesse/fc6d7f083812193edde5ac3f9865d11a) Lots of jQuery. Uses variables to store parts of speech
 * [Values, Types, Operators Guided Notes or Worksheet] (https://docs.google.com/document/d/1UdKqYGZ8imQGA0uwg9KE91xmITyrjPUW_ugea9Klwek/edit?ts=5874f007#heading=h.uhvz8bpln74z) Part 1: Students differentiate between boolean, number, and string. Part 2: Operators (+, *, /, !==, ===, <, <=) Part 3: Variables Part 4: Variables+Operators
 * [Variables AND Operators] (https://docs.google.com/presentation/d/1g3LV1x-0WTxEyLE60uiHse-iPIA2r5-AwgptUJfbJOk/edit#slide=id.g1bbfb55227_3_50) Here's a slideshow that uses the Variables + Operators worksheet as the Guided Practice. This lesson could fit nicely after the Variable lesson and before the conditional lesson.
+* [If/Else Code Modification Practice](https://popcode.org/?gist=a9c3336d96e106394037e522ecc41fa0) (scaffolds approach used in Hi/Lo project)
 
 
 ##Unit 10: Functions
