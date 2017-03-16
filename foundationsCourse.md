@@ -84,3 +84,5 @@ Please provide links to resources you created based on the unit it is most relev
 * [Vocabulary Posters] (https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.
 
 * [Interactive jQuery Reference Table] (https://popcode.org/?gist=ad90bdd7a31ba4c0c84c1bec0320a95b) This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.
+
+*[Bloom's Taxonomy Question Prompts](https://education.illinoisstate.edu/downloads/casei/5-02-Revised%20Blooms.pdf)--These question prompts help you script out CFUs at a variety of difficulty levels so that you can asked targeted questions to specific students or encourage higher ordered thinking among all your students!
