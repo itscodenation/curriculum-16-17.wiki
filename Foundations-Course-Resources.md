@@ -1,4 +1,3 @@
-# Foundations Course Resources
 Please provide links to resources you created based on the unit it is most relevant to
 
 ## Unit 0: Introductions
