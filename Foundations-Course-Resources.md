@@ -82,6 +82,7 @@ I couldn't find any material pertaining to AND + OR operators so I created a les
 
 ## Unit 11: Math & Arrays
 * [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee) A project that uses jQuery and an array to change the background color of a webpage.
+* [Array Activities Using Qunit](https://popcode.org/?gist=113ed5522ad673d8db82b046c4bc7b52)
 
 
 ## Unit 12: Loops
