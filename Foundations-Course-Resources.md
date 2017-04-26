@@ -97,6 +97,13 @@ I couldn't find any material pertaining to AND + OR operators so I created a les
 ## Non-Internet Activities
 * [Coding Race Activity](https://docs.google.com/document/d/1OAFZ5bHCTOdDEfPaigZgAlOgh43fwMUOpjY3p6tj5Z8/edit) A team-based debugging activity with several rounds and an answer key. 
 
+## Games
+
+* [Code Combat](https://codecombat.com/) CodeCombat is a platform for students to learn computer science while playing through a real game.
+* [Lightbot](http://lightbot.com/flash.html) Program Lightbot to light up all of the blue squares!
+
+* [Flexbox Froggy](https://flexboxfroggy.com/) Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!
+
 ## Other
 * [Algorithms](https://docs.google.com/presentation/d/1e6-VRFrFIvtS12gBb86giq5UEnMfYKfhwyCukWNtK0Q/edit?ts=58745e9b#slide=id.g1a6addcc80_0_13) Use Scratch to practice creating an algorithm.
 
