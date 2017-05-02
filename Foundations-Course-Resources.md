@@ -79,6 +79,7 @@ I couldn't find any material pertaining to AND + OR operators so I created a les
 ## Unit 10: Functions
 
 * [Fun with Fauna](https://docs.google.com/presentation/d/1eggtCJ8tM1tYDWepJEClzTDVFmc6g2QR1idO8lM58fs/edit#slide=id.g1d7e152ec7_0_21)—students practice writing their own functions, which take parameters, modify them based on an `if` statement, and then return a value.
+* [User/password login and greeting](http://jsbin.com/turazo/edit?html,js,output)
 
 ## Unit 11: Math & Arrays
 * [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee) A project that uses jQuery and an array to change the background color of a webpage.
