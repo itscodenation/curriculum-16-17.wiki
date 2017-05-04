@@ -86,6 +86,10 @@ I couldn't find any material pertaining to AND + OR operators so I created a les
 * [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee) A project that uses jQuery and an array to change the background color of a webpage.
 * [Array Exercises Using Qunit](https://popcode.org/?gist=113ed5522ad673d8db82b046c4bc7b52)
 * [Magic 8 Ball Project](https://drive.google.com/open?id=1JveoGg_qnK-4ikf9flg8As1irBhIqTtF_0vKj-IP4ns)
+* [Name Randomizer Redux Slides](https://docs.google.com/presentation/d/1M5A4b5Qt4eVsMZWm1rCrOL-QfpGGKQypE_59Bj6W3pQ/edit?usp=sharing)
+* [Name Randomizer QUnit Tests](https://popcode.org/?gist=e45bda4cae28e6c2bd6ff8c450acd56e)
+* [Name Randomizer Redux Project](https://popcode.org/?gist=453defacbb5d5e15c4e1d4505d00fa77) (This project is paired with the QUnit tests)
+* [Array Review and HackerRank](https://docs.google.com/presentation/d/1lcMAAqJ9TMEzIqaX0fjYxzbYFu3OoE-phmQ9YQU1G10/edit?usp=sharing)
 
 
 
