@@ -97,7 +97,7 @@ I couldn't find any material pertaining to AND + OR operators so I created a les
 
 
 ## Unit 13: Animations and Collisions
-[Mario Game](https://popcode.org/?gist=ca2437d274496930e6d2ed927f17e8b7)--Use keydown events to make the character move right and left and to react to a collision with another character (students will have to add in another character to the game board). Extra challenges would include, using a keydown event to jump and capture coin (and a counter function to keep track of coins).
+[Mario Game](https://popcode.org/?gist=ca2437d274496930e6d2ed927f17e8b7)--Use keydown events to make the character move right and left and to react to a collision with another character (students will have to add in another character to the game board). Extra challenges would include: using a keydown event to make Mario jump, add a counter and have it increase by 1 every time Mario jumps, make the coin disappear when Mario jumps up and reappear when he lands.
 
 ## Unit 14: Capstone Project 
 * [Snake Game](https://docs.google.com/document/d/1oP5NZuaqvgvvVlcrYpEn2PTLRtKZDE3-bk5jjbsRcno/edit) Potential alternative project that can be challenging yet rewarding. (includes lesson plans and solution code)
