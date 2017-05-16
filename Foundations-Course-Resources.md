@@ -121,3 +121,6 @@ I couldn't find any material pertaining to AND + OR operators so I created a les
 
 * [Bloom's Taxonomy Question Prompts](https://education.illinoisstate.edu/downloads/casei/5-02-Revised%20Blooms.pdf)
 These question prompts help you script out CFUs at a variety of difficulty levels so that you can ask targeted questions to specific students or encourage higher ordered thinking among all your students!
+
+* [Random Cell Colors - ](https://popcode.org?gist=cc50ea5a3301b4f7d0c175e498f591ea)
+Loop in jQuery, random numbers, and setInterval
